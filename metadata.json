@@ -1,0 +1,8 @@
+
+{
+  "name": "DateNight Roulette - Couple's Restaurant Picker",
+  "description": "A beautiful, real-time synchronized restaurant picker for couples, featuring an interactive lucky wheel, AI-powered food recommendations, and menu image analysis.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
